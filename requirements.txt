@@ -1,0 +1,5 @@
+python-telegram-bot[job-queue]==21.10
+openai==1.75.0
+sqlalchemy==2.0.40
+python-dotenv==1.1.0
+pydantic==2.11.3
